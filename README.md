@@ -44,7 +44,7 @@ Here you can find my projects involving Python, automation, and software develop
 
 ## 📫 Connect with me
 
-* 🐙 **GitHub:** [otavio-silvva-collab](https://github.com)
+* 🐙 **X:** [@Otagonsilva](https://x.com/Otagonsilva)
 * 💼 **LinkedIn:** [Otávio Gonçalves da Silva](https://linkedin.com)
 * 📧 **Email:** [otaviosilva18383@gmail.com](mailto:otaviosilva18383@gmail.com)
 
