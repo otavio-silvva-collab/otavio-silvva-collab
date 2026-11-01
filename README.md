@@ -46,8 +46,7 @@ Here you can find my projects involving Python, automation, and software develop
 
 * 🐙 **X:** [@Otagonsilva](https://x.com/Otagonsilva)
 * 💼 **LinkedIn:** [Otávio Gonçalves da Silva](https://linkedin.com)
-* 📧 **Email:** [expressim960@gmail.com](mailto:expressim960@gmail.com)
-
+* 📧 **Email:** [otaviosilva18383@gmail.com](mailto:otaviosilva18383@gmail.com)
 ---
 
 <div align="center">
