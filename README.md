@@ -18,7 +18,7 @@
 * 🎓 Systems Development Technician student at **ETEC Orlândia**.
 * 🌱 Always learning and improving my programming skills.
 
----w
+---
 
 ## 🛠️ Technologies & Tools
 
