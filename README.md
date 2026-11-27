@@ -1,54 +1,66 @@
-<div align="center">
-  <h1>Hi, I'm Otávio Gonçalves da Silva 👋</h1>
-  <h3>Python Developer | Back-end • Automation • SQL</h3>
+ <div align="center">
 
-  <p>
-    I'm a Python Developer focused on building back-end applications,
-    automation scripts, and solving problems through code.
-  </p>
+# Hi, I'm Otávio Gonçalves da Silva 👋
+
+### Engineering Student | Python Developer | Technology Enthusiast
+
+I'm a Mechanical Engineering student at **FAFRAM**, currently in my **1st semester**, with a strong interest in programming, software development, and technology.
+
+I enjoy building projects, automating tasks, and using programming to solve practical problems.
+
 </div>
 
 ---
 
 ## 🚀 About Me
 
-* 🐍 **Python Developer** passionate about programming and technology.
-* 💻 Focused on **back-end development** and **automation**.
-* 🗄️ Experience with **SQL** and database integration.
-* 🎓 Systems Development Technician student at **ETEC Orlândia**.
-* 🌱 Always learning and improving my programming skills.
-
----
+- 🎓 **Mechanical Engineering** student at FAFRAM — 1st semester.
+- 💻 Graduated as a **Systems Development Technician** from ETEC Orlândia.
+- 🐍 Interested in **Python development**, automation, and data analysis.
+- 🗄️ Familiar with SQL and database concepts.
+- 🐧 Interested in Linux and open-source technologies.
+- 🌱 Constantly learning and exploring new technologies.
 
 ## 🛠️ Technologies & Tools
 
-* 🐍 **Languages:** Python
-* 🗄️ **Databases:** SQL
-* 💻 **Tools & Libraries:** Git, GitHub, Linux, Pandas, NumPy
+**Languages**
+- Python
+- SQL
 
-### Areas of Expertise
-* ⚙️ Back-end applications
-* 🤖 Automation scripts & Web Scraping
-* 📊 Data manipulation & Analysis
-* 🗄️ Database architecture & integration
+**Libraries & Data Analysis**
+- Pandas
+- NumPy
 
----
+**Tools & Environment**
+- Git & GitHub
+- Linux
+- Jupyter Notebook
+
+## 💡 Areas of Interest
+
+- Python Development
+- Task Automation
+- Web Scraping
+- Data Analysis
+- Database Management
+- Software Development
+- Technology applied to Engineering
 
 ## 📌 Projects
 
-Here you can find my projects involving Python, automation, and software development.
+I use GitHub to share personal projects, experiments, and applications involving programming, automation, and technology.
 
-<!-- Adicione seus repositórios reais aqui conforme for desenvolvendo -->
+Feel free to explore my repositories!
 
----
+## 📫 Connect with Me
 
-## 📫 Connect with me
-
-* 🐙 **X:** [@Otagonsilva](https://x.com/Otagonsilva)
-* 💼 **LinkedIn:** [Otávio Gonçalves da Silva](https://linkedin.com)
+- 🐙 **X:** [@Otagonsilva](https://x.com/Otagonsilva)
+- 💼 **LinkedIn:** [Otávio Gonçalves da Silva](https://www.linkedin.com/in/otávio-gonçalves-da-silva-4343153b5/)
 
 ---
 
 <div align="center">
-  <i>"Building solutions with Python, one line of code at a time."</i>
+
+*“Building knowledge, developing ideas, and turning technology into solutions.”*
+
 </div>
