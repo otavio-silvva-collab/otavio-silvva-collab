@@ -4,7 +4,7 @@
 
 ### Engineering Student | Python Developer | Technology Enthusiast
 
-I'm a Mechanical Engineering student at **FAFRAM**, currently in my **1st semester**, with a strong interest in programming, software development, and technology.
+I'm a Mechanical Engineering student at **FAFRAM**, currently in my **1st semester**, with a strong interest in programming, software development, annd technology.
 
 I enjoy building projects, automating tasks, and using programming to solve practical problems.
 
